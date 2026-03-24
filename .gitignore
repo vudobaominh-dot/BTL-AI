@@ -1,0 +1,15 @@
+# Python rác
+__pycache__/
+*.py[cod]
+
+# Môi trường ảo
+venv/
+.env
+
+# Dữ liệu nặng (Nếu file .csv hoặc .pkl của bạn > 100MB)
+# movies.csv
+# credits.csv
+# similarity.pkl
+
+# File hệ thống
+.DS_Store
